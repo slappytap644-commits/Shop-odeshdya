@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="widht=device-widht, initial-scale=1.0">
+<title>Магазин одежды</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Магазин<span>Одежды</span></div>
+        <nav>
+            <a href="#home">Главная</a>
+            <a href="#catalog">Каталог</a>
+            <a href="#about">О нас</a>
+        </nav>
+        <button class="cart-button" onclick="showCart()">
+            Корзина (<span id="cart-count">0</span>)
+            </button>
+            </header>
+            <section class="hero" id="home">
+                <div class="hero-content">
+                    <p>Новая коллекция</p>
+                    <h1>Ты носишь<br>Остальный в восторге</h1>
+                    <p>Одежда которую хочешь носить вечно</p>
+                    <a href="#catalog" class="main-button">Смотреть каталог</a>
+                    </div>
+                    </section>
+                    <main id="catalog">
+                        <h2>НАША КОЛЛЕКЦИЯ</h2>
+                        <p class="subtitle">Выбирай свой стиль</p>
+                        <input
+                        type="text"
+                        id="search"
+                        placeholder="Найти одежду"
+                        >
+                        <div class="categories">
+                            <button onclick="filterProducts('Все')">Bce</button>
+                            <button onclick="filterProducts('Футболки')">Футболки</button>
+                            <button onclick="filterProducts('Худи')">Худи</button>
+                            <button onclick="filterProducts('Брюки')">Брюки</button>
+                            </div>
+                            <div class="products" id="products"></div>
+                            </main>
+                            <section id="about" class="about">
+                                <h2>Магазин одежды</h2>
+                                <p>Мы помогаем тебе выглядеть стильно каждый день.</p>
+                                </section>
+                                <footer>
+                                    2026 Магазин Одежды. Все права защищены. 
+                                    </footer>
+                                    <div id="cart-modal" class="modal">
+                                        <div class="modal-content">
+                                            <button class="close" onclick="closeCart()">X</button>
+                                            <h2>Твоя корзина</h2>
+                                            <div id="cart-items"></div>
+                                            <h3>Итого: <span id="total">0</span> ₸</h3>
+                                            <button class="checkout" onclick="checkout()">Оформить заказ</button>
+                                            </div>
+                                            </div>
+                                            <script src="script.js"></script>
+                                            </body>
+                                            </html>
